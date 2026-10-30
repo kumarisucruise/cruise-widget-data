@@ -84,7 +84,7 @@
       if (!url) return;
       var st = stale ? null : c.st[a.id];
       var r = st in RANK ? RANK[st] : 4;
-      if (!best || r < best.r) best = {a: a, url: url, st: st, r: r};
+      if (!best || best.r > r) best = {a: a, url: url, st: st, r: r};
     });
     return best;
   }
@@ -133,6 +133,15 @@
     document.getElementById('asw-upd').textContent = stale
       ? '更新が止まっています。空室は各社で確認してください'
       : '空室は毎週更新・更新日 ' + feed.updated.replace(/-/g, '/');
+    // 1行も申し込める記号（○△◇）がない会社の列は出さない（更新が止まったときは記号を見ないのでリンクがあれば出す）
+    var shown = feed.agents.filter(function(a){
+      return feed.cruises.some(function(c){
+        var st = c.st[a.id];
+        if (!safeUrl(c.link[a.id])) return false;
+        return stale || st === 'ok' || st === 'few' || st === 'ans';
+      });
+    });
+    if (shown.length) feed.agents = shown;
     var th = document.getElementById('asw-th');
     feed.agents.forEach(function(a){
       var c = document.createElement('th'); c.className = 'c-ag'; c.textContent = a.label; th.appendChild(c);
