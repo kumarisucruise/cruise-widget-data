@@ -1,21 +1,11 @@
 {
- "generated_at": "2026-11-22T09:01+09:00",
+ "generated_at": "2026-11-29T16:26+09:00",
  "ports": {
   "hiroshima": {
    "name": "広島港",
-   "fetched_at": "2026-11-22",
+   "fetched_at": "2026-11-29",
    "source_url": "https://www.pref.hiroshima.lg.jp/soshiki/221/cruise-joho.html",
    "calls": [
-    {
-     "arr": "2026-11-25T09:00",
-     "dep": "2026-11-25T18:00",
-     "ship": "ノルウェージャン・ジェイド",
-     "capacity": 2352,
-     "berth": "宇品外貿第５バース",
-     "anchor": "#ncl",
-     "first_call": false,
-     "together": false
-    },
     {
      "arr": "2026-12-04T07:00",
      "dep": "2026-12-04T16:00",
@@ -71,54 +61,14 @@
   },
   "kagoshima": {
    "name": "マリンポートかごしま",
-   "fetched_at": "2026-11-22",
+   "fetched_at": "2026-11-29",
    "source_url": "https://www.pref.kagoshima.jp/ah09/infra/port/minato/cruising/kagoshimakour8yotei.html",
    "calls": [
-    {
-     "arr": "2026-11-24T07:00",
-     "dep": "2026-11-24T14:30",
-     "ship": "ノルウェージャン・ジェイド",
-     "capacity": 2402,
-     "berth": "マリンポート かごしま",
-     "anchor": "#ncl",
-     "first_call": false,
-     "together": false
-    },
-    {
-     "arr": "2026-11-25T07:00",
-     "dep": "2026-11-25T19:00",
-     "ship": "スペクトラム オブ ザ シーズ",
-     "capacity": 4246,
-     "berth": "マリンポート かごしま",
-     "anchor": "#royal",
-     "first_call": false,
-     "together": false
-    },
-    {
-     "arr": "2026-11-27T09:00",
-     "dep": "2026-11-27T18:00",
-     "ship": "ダイヤモンドプリンセス",
-     "capacity": 2706,
-     "berth": "マリンポート かごしま",
-     "anchor": "#dp",
-     "first_call": false,
-     "together": false
-    },
-    {
-     "arr": "2026-11-28T08:00",
-     "dep": "2026-11-28T17:00",
-     "ship": "イースタン・ヴィーナス",
-     "capacity": 532,
-     "berth": "マリンポート かごしま",
-     "anchor": "",
-     "first_call": false,
-     "together": false
-    },
     {
      "arr": "2026-12-12T08:00",
      "dep": "2026-12-12T17:00",
      "ship": "イースタン・ヴィーナス",
-     "capacity": 532,
+     "capacity": 720,
      "berth": "マリンポート かごしま",
      "anchor": "",
      "first_call": false,
@@ -149,19 +99,9 @@
   },
   "naha_tomari8": {
    "name": "那覇クルーズターミナル",
-   "fetched_at": "2026-11-22",
+   "fetched_at": "2026-11-28",
    "source_url": "https://nacru.my.site.com/s/?NHCR_ApplicationPublic__c-filterId=X20261",
    "calls": [
-    {
-     "arr": "2026-11-26T15:00",
-     "dep": "2026-11-26T22:00",
-     "ship": "スター ナビゲーター",
-     "capacity": 1800,
-     "berth": "泊８号",
-     "anchor": "#sn",
-     "first_call": false,
-     "together": false
-    },
     {
      "arr": "2026-12-07T13:00",
      "dep": "2026-12-07T21:00",
@@ -313,20 +253,40 @@
      "together": false
     },
     {
-     "arr": "2027-01-15T08:00",
-     "dep": "2027-01-15T18:00",
-     "ship": "アドラ・メディタラニア",
-     "capacity": 2114,
+     "arr": "2027-01-21T12:00",
+     "dep": "2027-01-21T21:00",
+     "ship": "スター ナビゲーター",
+     "capacity": 1800,
      "berth": "泊８号",
-     "anchor": "",
+     "anchor": "#sn",
      "first_call": false,
      "together": false
     },
     {
-     "arr": "2027-01-19T08:00",
-     "dep": "2027-01-19T18:00",
-     "ship": "アドラ・メディタラニア",
-     "capacity": 2114,
+     "arr": "2027-01-22T10:00",
+     "dep": "2027-01-22T21:00",
+     "ship": "MSCベリッシマ",
+     "capacity": 4500,
+     "berth": "泊８号",
+     "anchor": "#msc",
+     "first_call": false,
+     "together": false
+    },
+    {
+     "arr": "2027-01-24T08:00",
+     "dep": "2027-01-24T16:00",
+     "ship": "三井オーシャンさくら",
+     "capacity": 458,
+     "berth": "泊８号",
+     "anchor": "#mof",
+     "first_call": false,
+     "together": false
+    },
+    {
+     "arr": "2027-01-27T07:00",
+     "dep": "2027-01-27T19:00",
+     "ship": "サファイアプリンセス",
+     "capacity": 2670,
      "berth": "泊８号",
      "anchor": "",
      "first_call": false,
