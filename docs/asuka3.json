@@ -1,7 +1,7 @@
 {
   "ship": "asuka3",
   "label": "飛鳥III",
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "staleDays": 10,
   "agents": [
     {
@@ -21,40 +21,6 @@
     }
   ],
   "cruises": [
-    {
-      "depart": "2026-12-19",
-      "days": 4,
-      "port": "名古屋",
-      "course": "Xmas 名古屋発着 小松島ウィークエンドクルーズ",
-      "new": false,
-      "st": {
-        "his": "ans",
-        "best1": "ans",
-        "jtb": null
-      },
-      "link": {
-        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUTH_4D_NGP_111912.html",
-        "jtb": null
-      }
-    },
-    {
-      "depart": "2026-12-23",
-      "days": 4,
-      "port": "横浜",
-      "course": "Xmas 横浜発着 四日市クルーズ",
-      "new": false,
-      "st": {
-        "his": "ans",
-        "best1": "ans",
-        "jtb": null
-      },
-      "link": {
-        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUTH_4D_YOK_111913.html",
-        "jtb": null
-      }
-    },
     {
       "depart": "2026-12-26",
       "days": 10,
@@ -334,7 +300,7 @@
       "course": "ゴールデンウィーク 台湾周遊クルーズ",
       "new": false,
       "st": {
-        "his": "ok",
+        "his": "ans",
         "best1": "ans",
         "jtb": null
       },
@@ -623,7 +589,7 @@
       "course": "神戸発着 熊野大花火クルーズ",
       "new": false,
       "st": {
-        "his": "ans",
+        "his": "ok",
         "best1": "ans",
         "jtb": null
       },
