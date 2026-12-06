@@ -78,3 +78,15 @@ test('全社が失敗した週は日程を除外しない（フィードが空�
   const led = { initialized: '2026-10-01', lastFailed: ['his', 'best1'], cruises: { '2026-11-04': entry('2026-11-04', { marks: nul }) } };
   assert.strictEqual(buildFeed(led, cfg, '2026-10-15').cruises.length, 1);
 });
+
+test('列見出しのリンク：HISはafb固定、ベストワンはA8経由の船の一覧、無効な社はnull（飛鳥II・III共通）', () => {
+  for (const ship of ['asuka3', 'asuka2']) {
+    const c = require(`../ships/${ship}.json`);
+    const feed = buildFeed({ initialized: '2026-10-01', cruises: {} }, c, '2026-10-15');
+    const by = Object.fromEntries(feed.agents.map((a) => [a.id, a.link]));
+    assert.strictEqual(by.his, c.agents.his.linkUrl);
+    assert.ok(by.best1.startsWith('https://px.a8.net/'), by.best1);
+    assert.ok(by.best1.endsWith(encodeURIComponent(c.agents.best1.listUrl)), by.best1);
+    assert.strictEqual(by.jtb, null);
+  }
+});

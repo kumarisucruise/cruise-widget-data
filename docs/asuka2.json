@@ -1,0 +1,861 @@
+{
+  "ship": "asuka2",
+  "label": "飛鳥II",
+  "updated": "2026-12-06",
+  "staleDays": 10,
+  "agents": [
+    {
+      "id": "his",
+      "label": "HIS",
+      "asp": "afb",
+      "link": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287"
+    },
+    {
+      "id": "best1",
+      "label": "ベストワン",
+      "asp": "a8",
+      "link": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2Fuser_data%2Ftokusyu%2Fasukall.php"
+    },
+    {
+      "id": "jtb",
+      "label": "JTB",
+      "asp": "vc",
+      "link": null
+    }
+  ],
+  "cruises": [
+    {
+      "depart": "2026-12-26",
+      "days": 9,
+      "port": "神戸",
+      "course": "神戸発着 ニューイヤー台湾クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_9D_UKB_113093.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-01-04",
+      "days": 3,
+      "port": "神戸",
+      "course": "神戸発 新春の神戸・東京クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_113095.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-01-06",
+      "days": 4,
+      "port": "東京",
+      "course": "東京発着 旅はじめ 四日市クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_TYO_113049.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-01-11",
+      "days": 4,
+      "port": "横浜",
+      "course": "新春の清水クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_113050.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-02-27",
+      "days": 3,
+      "port": "横浜",
+      "course": "早春の週末 駿河湾クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_113051.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-02",
+      "days": 2,
+      "port": "横浜",
+      "course": "春の横浜・名古屋ワンナイトクルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_2D_YOK_113052.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-05",
+      "days": 3,
+      "port": "博多",
+      "course": "博多 A-style クルーズ ～春彩～",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_113055.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-07",
+      "days": 3,
+      "port": "博多",
+      "course": "博多発 春の博多・那覇クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_113060.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-09",
+      "days": 4,
+      "port": "那覇",
+      "course": "A-plus 沖縄 〜宮古・石垣〜",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_OKA_113062.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-12",
+      "days": 5,
+      "port": "那覇",
+      "course": "A-plus 沖縄 〜石垣・基隆〜",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_OKA_113063.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-20",
+      "days": 3,
+      "port": "横浜",
+      "course": "洋上の連休 スプリングクルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_3D_YOK_113099.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-22",
+      "days": 3,
+      "port": "横浜",
+      "course": "春の横浜・神戸クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_3D_YOK_113100.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-24",
+      "days": 6,
+      "port": "神戸",
+      "course": "神戸発着 陽春の上五島・佐世保クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_6D_UKB_113101.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-03-30",
+      "days": 6,
+      "port": "名古屋",
+      "course": "名古屋発着 種子島・古仁屋 春の島めぐり",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_6D_NGP_113102.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-04",
+      "days": 3,
+      "port": "名古屋",
+      "course": "名古屋発 春の名古屋・博多クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_NGP_113133.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-06",
+      "days": 6,
+      "port": "博多",
+      "course": "博多発着 春うらら 宮古・那覇クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_HKP_113145.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-16",
+      "days": 3,
+      "port": "横浜",
+      "course": "春の週末 伊豆諸島周遊クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_113150.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-18",
+      "days": 6,
+      "port": "横浜",
+      "course": "麗春の別府・種子島クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_YOK_121146.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-23",
+      "days": 3,
+      "port": "横浜",
+      "course": "春薫る 鳥羽 ウィークエンドクルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121147.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-04-26",
+      "days": 46,
+      "port": "横浜",
+      "course": "〜飛鳥クルーズ就航35周年記念〜2027年アラスカ・西海岸・ハワイグランドクルーズ",
+      "new": false,
+      "st": {
+        "his": null,
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": null,
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_21O_YOK_117018.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-12",
+      "days": 8,
+      "port": "神戸",
+      "course": "神戸発着 西国めぐり しまなみ探訪クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_8D_UKB_121148.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-19",
+      "days": 3,
+      "port": "神戸",
+      "course": "神戸 A-style クルーズ 〜翠彩〜",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121149.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-21",
+      "days": 3,
+      "port": "神戸",
+      "course": "神戸発 初夏の神戸・横浜クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121150.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-23",
+      "days": 4,
+      "port": "横浜",
+      "course": "横浜発 初夏の函館・小樽クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121151.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-26",
+      "days": 4,
+      "port": "小樽",
+      "course": "A-plus 北海道 〜稚内・網走〜",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_OTA_121152.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-06-30",
+      "days": 3,
+      "port": "小樽",
+      "course": "小樽発 初夏の小樽・金沢クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_OTA_121153.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-02",
+      "days": 8,
+      "port": "金沢",
+      "course": "金沢発着 夏の北海道クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_8D_KAP_121154.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-09",
+      "days": 3,
+      "port": "金沢",
+      "course": "金沢 A-style クルーズ 〜夏彩〜",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_KAP_121155.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-11",
+      "days": 3,
+      "port": "金沢",
+      "course": "金沢発 夏の金沢・博多クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_KAP_121156.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-14",
+      "days": 3,
+      "port": "博多",
+      "course": "博多発 夏の博多・神戸クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_121157.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-16",
+      "days": 4,
+      "port": "神戸",
+      "course": "神戸発着 日南花火クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_UKB_121158.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-21",
+      "days": 3,
+      "port": "神戸",
+      "course": "神戸発 夏の神戸・横浜クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121159.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-23",
+      "days": 4,
+      "port": "横浜",
+      "course": "蒲郡花火クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121160.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-27",
+      "days": 4,
+      "port": "横浜",
+      "course": "～麦わらの一味と航く～ ワンピース 鳥羽・伊豆諸島周遊クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121002.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-07-30",
+      "days": 3,
+      "port": "横浜",
+      "course": "～麦わらの一味と航く～ ワンピース ウィークエンド松崎クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121007.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-01",
+      "days": 3,
+      "port": "横浜",
+      "course": "～麦わらの一味と航く～ ワンピース みなとみらい花火クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121008.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-03",
+      "days": 7,
+      "port": "横浜",
+      "course": "竿燈・ねぶた祭クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_7D_YOK_121161.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-09",
+      "days": 6,
+      "port": "横浜",
+      "course": "伊東花火・阿波おどりクルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_YOK_121162.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-14",
+      "days": 3,
+      "port": "横浜",
+      "course": "夏休み ウィークエンドクルーズA",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121163.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-16",
+      "days": 5,
+      "port": "横浜",
+      "course": "熊野大花火・日高クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_YOK_121164.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-20",
+      "days": 3,
+      "port": "横浜",
+      "course": "夏休み ウィークエンドクルーズB",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121165.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-25",
+      "days": 3,
+      "port": "函館",
+      "course": "函館発 夏の函館・佐渡・金沢クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D__121166.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-08-31",
+      "days": 5,
+      "port": "金沢",
+      "course": "金沢発着 済州・釜山クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_KAP_121167.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-09-16",
+      "days": 3,
+      "port": "横浜",
+      "course": "HULA ON ASUKAⅡ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121168.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-09-18",
+      "days": 3,
+      "port": "横浜",
+      "course": "連休利用 オータムクルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121169.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-09-20",
+      "days": 3,
+      "port": "横浜",
+      "course": "横浜発 秋の横浜・名古屋クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121170.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-10-01",
+      "days": 3,
+      "port": "横浜",
+      "course": "ウィーンスタイルクルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121171.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-10-11",
+      "days": 12,
+      "port": "横浜",
+      "course": "〜飛鳥クルーズ就航35周年記念〜 秋の日本一周クルーズ",
+      "new": false,
+      "st": {
+        "his": "ans",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_12D_YOK_121172.html",
+        "jtb": null
+      }
+    },
+    {
+      "depart": "2027-10-23",
+      "days": 3,
+      "port": "横浜",
+      "course": "横浜発 秋の横浜・博多クルーズ",
+      "new": false,
+      "st": {
+        "his": "ok",
+        "best1": "ans",
+        "jtb": null
+      },
+      "link": {
+        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
+        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121173.html",
+        "jtb": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+<!-- 自動生成: node scripts/build-asuka2-widget.js（元は widget/asuka-widget.html）。ここを直接直さない -->
+<div class="asw" id="asw2" data-ship="asuka2" data-nosnippet>
+  <div class="asw-head"><b>飛鳥II 販売中のクルーズと旅行会社別の空室</b><span id="asw2-upd">空室は毎週更新</span></div>
+  <div class="asw-bar">
+    <select id="asw2-month" aria-label="出発月"><option value="">出発月：すべて</option></select>
+    <select id="asw2-port" aria-label="発着港"><option value="">発着港：すべて</option></select>
+    <span class="asw-hint" id="asw2-hint"></span>
+    <span class="asw-hint" id="asw2-hint2">※HISは飛鳥IIIの表が先に開きます。「飛鳥Ⅱ」のタブを押すと飛鳥IIのコースが出ます</span>
+    <details class="asw-key" id="asw2-key"><summary>記号の見方</summary><span class="asw-lg"><span class="r"><span class="ok">○</span>：予約可　<span class="few">△</span>：残りわずか　<span class="na">－</span>：取扱なし</span><span class="r"><span class="ng">✕</span>：満室・キャンセル待ち</span><span class="r"><span class="ans">◇</span>：リクエスト（申込後に回答）</span><span class="r"><span class="new">NEW</span>：2週間以内に追加</span></span></details>
+  </div>
+  <div class="asw-scroll"><table><thead><tr id="asw2-th"><th class="c-date">日程</th><th>クルーズ名</th></tr></thead><tbody id="asw2-list"><tr><td colspan="5" class="asw-msg">読み込み中…</td></tr></tbody></table></div>
+  <details class="asw-foot" id="asw2-note"><summary>ご利用上の注意</summary>記号は更新日時点の目安です。最新の空室・料金は各社で確認してください。どの会社でも申し込めなくなったクルーズは載せていません。</details>
+</div>
+<style>
+.asw{--asw-main:#857316;--asw-main-fg:#fff;--asw-th:#f6f1de;--asw-tag:#f6f1de;--asw-link:#203768;font-size:12px;border:1px solid #c9d1da;border-radius:6px;overflow:hidden;background:#fff;margin:12px 0;color:#1d2733}
+.asw-head{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--asw-main);color:var(--asw-main-fg);padding:5px 8px;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+.asw-head b{font-size:13px}.asw-head span{font-size:11px;white-space:nowrap;opacity:.9}
+.asw-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:5px 8px;border-bottom:1px solid #e1e6eb}
+.asw-bar select{font-size:11px;padding:2px 4px;border:1px solid #e1e6eb;border-radius:4px;background:#fff}
+.asw-hint{font-size:10px;color:#5d6b7a;width:100%}
+.asw-lg{display:block;color:#5d6b7a;font-size:11px}.asw-lg .r{display:block}
+.asw-scroll{max-height:176px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.asw table{border-collapse:collapse;width:100%;table-layout:fixed;margin:0}
+.asw th{position:sticky;top:0;background:var(--asw-th);font-weight:600;text-align:left;padding:3px 6px;border:0;border-bottom:1px solid #c9d1da;z-index:1}
+.asw td{padding:3px 6px;border:0;border-bottom:1px solid #e1e6eb;vertical-align:middle}
+.asw .c-date{width:112px;white-space:nowrap;font-size:11px}.asw .c-date br{display:none}
+.asw .c-name{overflow:hidden}
+.asw td a.c-nl{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:400;font-size:inherit;color:var(--asw-link);line-height:1.4}
+.asw .c-nl .go{font-weight:700;margin-left:2px}
+.asw .c-ag{width:52px;text-align:center}
+.asw td a{display:block;text-decoration:none;font-weight:700;font-size:14px;border-radius:3px;line-height:1.5}
+.asw .ok{color:#1a7f4b}.asw .few{color:#b06a00}.asw .ng{color:#8a8f96}.asw .ans{color:#0f6e8c}.asw .na{color:#b7bdc4}
+.asw .port{display:inline-block;font-size:10px;color:var(--asw-link);background:var(--asw-tag);border-radius:3px;padding:0 4px;margin-right:4px}
+.asw .new{display:inline-block;font-size:9px;font-weight:700;color:#fff;background:#d6453d;border-radius:3px;padding:0 3px;margin-right:4px}
+.asw .asw-msg{text-align:center;color:#5d6b7a;padding:12px}
+.asw-foot{padding:3px 8px;font-size:10px;color:#5d6b7a;background:#fafbfc;border-top:1px solid #e1e6eb}
+@media (max-width:480px){.asw td a.c-nl{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35}.asw .c-date{width:62px}.asw .c-date br{display:inline}.asw .c-ag{width:40px}}
+/* テーマの表スタイル（padding12px・罫線・line-height）に負けないよう #asw2 で上書き */
+#asw2 table{border:0!important;margin:0!important}
+#asw2 th,#asw2 td{padding:3px 6px!important;border:0!important;border-bottom:1px solid #e1e6eb!important;line-height:1.4!important;font-size:12px!important}
+#asw2 th{border-bottom:1px solid #c9d1da!important;font-size:11px!important}
+#asw2 .asw-lg,#asw2 .asw-hint{line-height:1.5}
+@media (max-width:480px){#asw2 .asw-head{flex-direction:column;align-items:flex-start;gap:2px}#asw2 .asw-head b{font-size:12px;line-height:1.4}#asw2 .asw-head span{white-space:normal;font-size:10px}#asw2 .asw-scroll{max-height:260px}#asw2 th,#asw2 td{padding:3px 2px!important}#asw2 .c-ag{width:50px}#asw2 th.c-ag{font-size:9px!important;line-height:1.2!important}#asw2 .c-date{width:64px}}
+#asw2 .asw-key{width:100%}#asw2 .asw-key summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--asw-link);line-height:1.5}#asw2 .asw-key .asw-lg{margin-top:2px}
+#asw2 .asw-foot summary{cursor:pointer;font-weight:600;color:var(--asw-link);font-size:10px;line-height:1.5}
+#asw2 .asw-lg{display:block}#asw2 .asw-lg .r{display:block}
+#asw2 th.c-ag a{display:block;color:var(--asw-link);text-decoration:underline;font-weight:700;font-size:inherit;line-height:inherit}
+</style>
+<script>
+(function(){
+  var FEED = 'https://kumarisucruise.github.io/cruise-widget-data/asuka2.json';
+  var root = document.getElementById('asw2');
+  var page = root.getAttribute('data-page') || location.pathname.replace(/\/+$/, '').split('/').pop() || 'home';
+  var verb = page === 'asuka3-price' ? '料金と空室' : '空室';
+  var MARK = {ok:'○', few:'△', ng:'✕', ans:'◇'};
+  var WD = ['日','月','火','水','木','金','土'];
+  var list = document.getElementById('asw2-list');
+  var selM = document.getElementById('asw2-month');
+  var selP = document.getElementById('asw2-port');
+  var firstFilter = true;
+  var feed = null;
+  var stale = false;
+  document.getElementById('asw2-hint').textContent = 'クルーズ名か記号をタップすると、各社の' + verb + 'のページを開きます';
+  if (window.innerWidth > 480) { document.getElementById('asw2-key').open = true; document.getElementById('asw2-note').open = true; }
+
+  // 読み込み時には送らない（操作したときだけ）
+  function track(name, params){
+    if (typeof gtag === 'function') gtag('event', name, params);
+  }
+  function md(d){ return (d.getMonth()+1) + '/' + d.getDate() + '(' + WD[d.getDay()] + ')'; }
+  function esc(s){ return String(s).replace(/[<>"]/g, function(c){ return {'<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function uniq(a){ return a.filter(function(v, i){ return a.indexOf(v) === i; }); }
+  // データが書き換えられても、決まったASP以外（javascript: や知らないサイト）にはリンクしない
+  var ALLOWED = ['https://t.afi-b.com/', 'https://px.a8.net/', 'https://ck.jp.ap.valuecommerce.com/'];
+  function safeUrl(u){
+    if (typeof u !== 'string') return null;
+    return ALLOWED.some(function(p){ return u.indexOf(p) === 0; }) ? u : null;
+  }
+
+  // クルーズ名を押したときの行き先: 空きのある順（○→△→◇→✕）、同じなら表の左（HIS）を優先
+  var RANK = {ok:0, few:1, ans:2, ng:3};
+  function bestAgent(c){
+    var best = null;
+    feed.agents.forEach(function(a){
+      var url = safeUrl(c.link[a.id]);
+      if (!url) return;
+      var st = stale ? null : c.st[a.id];
+      var r = st in RANK ? RANK[st] : 4;
+      if (!best || best.r > r) best = {a: a, url: url, st: st, r: r};
+    });
+    return best;
+  }
+
+  function render(){
+    var m = selM.value, p = selP.value;
+    var rows = feed.cruises.filter(function(c){
+      var okM = m ? c.depart.slice(0, 7) === m : true;
+      var okP = p ? c.port === p : true;
+      return okM ? okP : false;
+    });
+    var cols = feed.agents.length + 2;
+    if (rows.length === 0) { list.innerHTML = '<tr><td colspan="' + cols + '" class="asw-msg">条件に合うクルーズはありません</td></tr>'; return; }
+    list.innerHTML = '';
+    rows.forEach(function(c){
+      var s = new Date(c.depart + 'T00:00:00+09:00');
+      var e = new Date(s.getTime() + (c.days - 1) * 864e5);
+      var name = (c['new'] ? '<span class="new">NEW</span>' : '') + '<span class="port">' + esc(c.port) + '</span>' + esc(c.course);
+      var best = bestAgent(c);
+      var html = '<td class="c-date">' + md(s) + '-<br>' + md(e) + '</td>'
+        + '<td class="c-name" title="' + esc(c.course) + '">'
+        + (best ? '<a class="c-nl" href="' + esc(best.url) + '" target="_blank" rel="nofollow sponsored noopener"'
+            + ' data-agent="' + best.a.id + '" data-asp="' + best.a.asp + '" data-status="' + (best.st || 'stale') + '" data-date="' + c.depart + '" data-via="name"'
+            + ' aria-label="' + esc(c.course) + 'を' + esc(best.a.label) + 'で見る">' + name + '<span class="go">›</span></a>' : name)
+        + '</td>';
+      feed.agents.forEach(function(a){
+        var st = stale ? null : c.st[a.id];
+        var url = safeUrl(c.link[a.id]);
+        if (!url) { html += '<td class="c-ag na">－</td>'; return; }
+        var label = st ? MARK[st] : '→';
+        var cls = st ? st : 'na';
+        html += '<td class="c-ag"><a class="' + cls + '" href="' + esc(url) + '" target="_blank" rel="nofollow sponsored noopener"'
+          + ' data-agent="' + a.id + '" data-asp="' + a.asp + '" data-status="' + (st || 'stale') + '" data-date="' + c.depart + '"'
+          + ' aria-label="' + esc(a.label) + 'で' + verb + 'を見る">' + label + '</a></td>';
+      });
+      var tr = document.createElement('tr');
+      tr.innerHTML = html;
+      list.appendChild(tr);
+    });
+  }
+
+  function init(data){
+    feed = data;
+    var age = Math.round((Date.now() - Date.parse(feed.updated + 'T00:00:00+09:00')) / 864e5);
+    stale = age > feed.staleDays;
+    document.getElementById('asw2-upd').textContent = stale
+      ? '更新が止まっています。空室は各社で確認してください'
+      : '空室は毎週更新・更新日 ' + feed.updated.replace(/-/g, '/');
+    // 1行も申し込める記号（○△◇）がない会社の列は出さない（更新が止まったときは記号を見ないのでリンクがあれば出す）
+    var shown = feed.agents.filter(function(a){
+      return feed.cruises.some(function(c){
+        var st = c.st[a.id];
+        if (!safeUrl(c.link[a.id])) return false;
+        return stale || st === 'ok' || st === 'few' || st === 'ans';
+      });
+    });
+    if (shown.length) feed.agents = shown;
+    var th = document.getElementById('asw2-th');
+    // 列見出しの社名も押せそうに見えるのでリンクにする（11/3: 押されたのにリンクが無い場所を残さない）
+    feed.agents.forEach(function(a){
+      var c = document.createElement('th'); c.className = 'c-ag';
+      var url = safeUrl(a.link);
+      if (url) {
+        var l = document.createElement('a');
+        l.href = url; l.target = '_blank'; l.rel = 'nofollow sponsored noopener'; l.textContent = a.label;
+        l.setAttribute('data-agent', a.id); l.setAttribute('data-asp', a.asp); l.setAttribute('data-status', 'header');
+        l.setAttribute('data-date', ''); l.setAttribute('data-via', 'header');
+        l.setAttribute('aria-label', a.label + 'で' + feed.label + 'のクルーズ一覧を見る');
+        c.appendChild(l);
+      } else c.textContent = a.label;
+      th.appendChild(c);
+    });
+    uniq(feed.cruises.map(function(c){ return c.depart.slice(0, 7); })).forEach(function(v){
+      selM.add(new Option(v.replace('-', '年') + '月', v));
+    });
+    uniq(feed.cruises.map(function(c){ return c.port; })).forEach(function(v){ selP.add(new Option(v + '発着', v)); });
+    render();
+  }
+
+  function onFilter(ev){
+    track('cruise_widget_filter', {ship: feed.ship, page: page, filter: ev.target.id === 'asw-month' ? 'month' : 'port', value: ev.target.value || 'all', first: firstFilter});
+    firstFilter = false;
+    render();
+  }
+  selM.addEventListener('change', onFilter);
+  selP.addEventListener('change', onFilter);
+  root.addEventListener('click', function(ev){
+    var a = ev.target.closest('a[data-agent]');
+    if (!a) return;
+    track('cruise_widget_agent_click', {ship: feed ? feed.ship : root.getAttribute('data-ship'), page: page, agent: a.getAttribute('data-agent'), asp: a.getAttribute('data-asp'), status: a.getAttribute('data-status'), depart: a.getAttribute('data-date'), via: a.getAttribute('data-via') || 'mark'});
+  });
+
+  fetch(FEED, {cache: 'no-cache'}).then(function(r){
+    if (!r.ok) throw new Error('feed ' + r.status);
+    return r.json();
+  }).then(init).catch(function(){
+    list.innerHTML = '<tr><td colspan="5" class="asw-msg">空室の表示を読み込めませんでした。'
+      + '<a href="https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&amp;p=m9111287" target="_blank" rel="nofollow sponsored noopener" data-agent="his" data-asp="afb" data-status="error" data-date="">HISで飛鳥IIの空室を見る</a></td></tr>';
+  });
+})();
+</script>

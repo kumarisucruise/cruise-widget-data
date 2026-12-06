@@ -5,6 +5,7 @@
   "agents": {
     "his":   { "label": "HIS", "asp": "afb",
                "searchUrl": "https://domestic-cruise.his-j.com/cruise/search/?s=recommended&searchKeyword=%E9%A3%9B%E9%B3%A5%E2%85%A2&p=",
+               "codePrefix": "ASUKA3-",
                "detailUrl": "https://domestic-cruise.his-j.com/cruise/detail?code=",
                "linkUrl": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287" },
     "best1": { "label": "ベストワン", "asp": "a8",
@@ -18,6 +19,7 @@
   "official": {
     "listUrl": "https://plan.asukacruise.co.jp/cruise/",
     "base": "https://plan.asukacruise.co.jp",
+    "listShip": "asuka3",
     "shipPath": "/asuka3/",
     "listCutoffDays": 28
   },

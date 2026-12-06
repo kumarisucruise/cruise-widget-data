@@ -23,3 +23,10 @@ test('公式詳細：空室状況の行（15客室）を文字で返す', () => 
   assert.ok(cells.length >= 10, `客室数 ${cells.length}`);
   cells.forEach((c) => assert.ok(['○', '△', '✕', '希望受付'].includes(c), `想定外の文字: ${c}`));
 });
+
+test('公式一覧：カードの class から船（asuka2 / asuka3）が取れる', () => {
+  const list = parseOfficialList(fx('official-list.html'));
+  assert.ok(list.every((c) => c.ship === 'asuka2' || c.ship === 'asuka3'), '全件に船がある');
+  assert.strictEqual(list.find((c) => c.id === '99953').ship, 'asuka3');
+  assert.ok(list.some((c) => c.ship === 'asuka2'));
+});

@@ -27,6 +27,12 @@ jobs:
         run: node scripts/update.js asuka3
         env:
           ALLOW_REMOVE: ${{ github.event.inputs.allow_remove }}
+      # 飛鳥II（2026-12-06追加）。飛鳥IIIが失敗しても動かす
+      - id: upd2
+        continue-on-error: true
+        run: node scripts/update.js asuka2
+        env:
+          ALLOW_REMOVE: ${{ github.event.inputs.allow_remove }}
       - name: commit
         if: always()
         run: |
@@ -36,7 +42,7 @@ jobs:
           git commit -m "data: weekly update $(date -u +%F)" || echo "no changes"
           git push
       - name: fail if update failed (GitHub sends mail)
-        if: steps.upd.outcome == 'failure'
+        if: steps.upd.outcome == 'failure' || steps.upd2.outcome == 'failure'
         run: |
-          cat ledger/last-run.json
+          cat ledger/last-run-*.json
           exit 1

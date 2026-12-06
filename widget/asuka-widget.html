@@ -43,6 +43,7 @@
 #asw .asw-key{width:100%}#asw .asw-key summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--asw-link);line-height:1.5}#asw .asw-key .asw-lg{margin-top:2px}
 #asw .asw-foot summary{cursor:pointer;font-weight:600;color:var(--asw-link);font-size:10px;line-height:1.5}
 #asw .asw-lg{display:block}#asw .asw-lg .r{display:block}
+#asw th.c-ag a{display:block;color:var(--asw-link);text-decoration:underline;font-weight:700;font-size:inherit;line-height:inherit}
 </style>
 <script>
 (function(){
@@ -143,8 +144,19 @@
     });
     if (shown.length) feed.agents = shown;
     var th = document.getElementById('asw-th');
+    // 列見出しの社名も押せそうに見えるのでリンクにする（11/3: 押されたのにリンクが無い場所を残さない）
     feed.agents.forEach(function(a){
-      var c = document.createElement('th'); c.className = 'c-ag'; c.textContent = a.label; th.appendChild(c);
+      var c = document.createElement('th'); c.className = 'c-ag';
+      var url = safeUrl(a.link);
+      if (url) {
+        var l = document.createElement('a');
+        l.href = url; l.target = '_blank'; l.rel = 'nofollow sponsored noopener'; l.textContent = a.label;
+        l.setAttribute('data-agent', a.id); l.setAttribute('data-asp', a.asp); l.setAttribute('data-status', 'header');
+        l.setAttribute('data-date', ''); l.setAttribute('data-via', 'header');
+        l.setAttribute('aria-label', a.label + 'で' + feed.label + 'のクルーズ一覧を見る');
+        c.appendChild(l);
+      } else c.textContent = a.label;
+      th.appendChild(c);
     });
     uniq(feed.cruises.map(function(c){ return c.depart.slice(0, 7); })).forEach(function(v){
       selM.add(new Option(v.replace('-', '年') + '月', v));
@@ -160,10 +172,10 @@
   }
   selM.addEventListener('change', onFilter);
   selP.addEventListener('change', onFilter);
-  list.addEventListener('click', function(ev){
+  root.addEventListener('click', function(ev){
     var a = ev.target.closest('a[data-agent]');
     if (!a) return;
-    track('cruise_widget_agent_click', {ship: feed.ship, page: page, agent: a.getAttribute('data-agent'), asp: a.getAttribute('data-asp'), status: a.getAttribute('data-status'), depart: a.getAttribute('data-date'), via: a.getAttribute('data-via') || 'mark'});
+    track('cruise_widget_agent_click', {ship: feed ? feed.ship : root.getAttribute('data-ship'), page: page, agent: a.getAttribute('data-agent'), asp: a.getAttribute('data-asp'), status: a.getAttribute('data-status'), depart: a.getAttribute('data-date'), via: a.getAttribute('data-via') || 'mark'});
   });
 
   fetch(FEED, {cache: 'no-cache'}).then(function(r){

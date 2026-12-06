@@ -1,15 +1,29 @@
 const cheerio = require('cheerio');
 
-// 一覧：カードごとに dd span[id=YYYYMMDD]（出発日）と a.btn_course（詳細）が同じ親にある
+// 一覧：カードごとに dd span[id=YYYYMMDD]（出発日）と a.btn_course（詳細）がある。
+// 飛鳥IIIのページは同じ親、飛鳥IIのページ（asukall.php）はボタンが別の div にあるので、
+// ボタンが1つだけのまとまり（＝そのカード）の中で親をさかのぼって出発日を探す
+function departSpan($, a) {
+  const isDate = (__, s) => /^\d{8}$/.test($(s).attr('id') || '');
+  let scope = $(a).parent();
+  while (scope.length && scope.find('a.btn_course').length <= 1) {
+    const span = scope.find('span[id]').filter(isDate).first();
+    if (span.length) return span;
+    scope = scope.parent();
+  }
+  return null;
+}
+
+// linkPrefix は1つでも配列でもよい（飛鳥IIのページには、飛鳥IIの便が /B/ASUKATH/NI__ASUKATH_ASUKA_ で混ざる）
 function parseBest1List(html, linkPrefix) {
   const $ = cheerio.load(html);
   const out = [];
   const seen = new Set();
-  $(`a.btn_course[href^="${linkPrefix}"]`).each((_, a) => {
+  const sel = [].concat(linkPrefix).map((p) => `a.btn_course[href^="${p}"]`).join(', ');
+  $(sel).each((_, a) => {
     const href = $(a).attr('href');
-    const span = $(a).parent().find('span[id]')
-      .filter((__, s) => /^\d{8}$/.test($(s).attr('id') || '')).first();
-    const id = span.attr('id');
+    const span = departSpan($, a);
+    const id = span && span.attr('id');
     if (!id || seen.has(href)) return;
     seen.add(href);
     out.push({ depart: `${id.slice(0, 4)}-${id.slice(4, 6)}-${id.slice(6, 8)}`, path: href });

@@ -1,6 +1,7 @@
 const cheerio = require('cheerio');
 
-// 一覧：飛鳥II も混ざる。船の判定は詳細ページの転送先（/asuka3/）で行う
+// 一覧：飛鳥II と飛鳥III が混ざる。カードの class（cruise_asuka2_item / cruise_asuka3_item）を ship に入れる。
+// 船の判定はこの ship と、詳細ページの転送先（飛鳥IIIは /asuka3/ へ転送、飛鳥IIは /cruise/ のまま）の両方で行う
 function parseOfficialList(html) {
   const $ = cheerio.load(html);
   const out = [];
@@ -12,8 +13,10 @@ function parseOfficialList(html) {
     if (!m || seen.has(m[1])) return;
     seen.add(m[1]);
     const days = /(\d+)日間/.exec(box.find('.period_c').text());
+    const ship = /\bcruise_(\w+?)_item\b/.exec(box.attr('class') || '');
     out.push({
       id: m[1],
+      ship: ship ? ship[1] : null,
       depart: box.find('.d-date_c time').attr('datetime') || null,
       days: days ? Number(days[1]) : null,
       port: box.find('.place_c a.click-show-port').first().text().trim(),

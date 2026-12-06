@@ -26,3 +26,12 @@ test('ベストワン詳細：日付の表が見つからなければ先頭の�
   assert.strictEqual(r.fallback, true);
   assert.ok(r.texts.length >= 5);
 });
+
+// 飛鳥IIのページ（asukall.php）はボタンが出発日と別の div にあり、飛鳥IIの便が /B/ASUKATH/…_ASUKA_ にも混ざる
+test('ベストワン一覧（飛鳥II）：別 div のボタンでも出発日が取れ、分類ずれの便も拾う', { skip: !fs.existsSync(path.join(__dirname, 'fixtures', 'best1-list-asuka2.html')) }, () => {
+  const list = parseBest1List(fx('best1-list-asuka2.html'), ['/B/ASU/', '/B/ASUKATH/NI__ASUKATH_ASUKA_']);
+  assert.ok(list.length >= 40, `件数 ${list.length}`);
+  assert.ok(list.some((r) => r.path.startsWith('/B/ASUKATH/NI__ASUKATH_ASUKA_')), '分類ずれの便がある');
+  assert.ok(!list.some((r) => r.path.includes('_ASUTH_')), '飛鳥IIIの便は入らない');
+  list.forEach((r) => assert.match(r.depart, /^\d{4}-\d{2}-\d{2}$/));
+});

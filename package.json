@@ -6,8 +6,9 @@
   "scripts": {
     "test": "node --test \"test/*.test.js\"",
     "test:ci": "node --test test/marks.test.js test/ledger.test.js test/build.test.js test/checks.test.js test/official-presale.test.js test/port-today-logic.test.js test/http.test.js",
-    "update": "node scripts/update.js asuka3",
-    "build:port-widget": "node scripts/build-port-widget.js"
+    "update": "node scripts/update.js asuka3 && node scripts/update.js asuka2",
+    "build:port-widget": "node scripts/build-port-widget.js",
+    "build:asuka2-widget": "node scripts/build-asuka2-widget.js"
   },
   "dependencies": {
     "cheerio": "1.0.0"
