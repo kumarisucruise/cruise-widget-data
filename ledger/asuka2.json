@@ -1,13 +1,13 @@
 {
   "ship": "asuka2",
   "initialized": "2026-12-06",
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "cruises": {
     "2026-12-19": {
       "depart": "2026-12-19",
       "first_seen": "2026-12-06",
       "soldout_at": "2026-12-06",
-      "missing_since": null,
+      "missing_since": "2026-12-10",
       "marks": {
         "official": "few",
         "his": "ng",
@@ -25,7 +25,7 @@
       "depart": "2026-12-21",
       "first_seen": "2026-12-06",
       "soldout_at": "2026-12-06",
-      "missing_since": null,
+      "missing_since": "2026-12-10",
       "marks": {
         "official": "ok",
         "his": "ng",
@@ -43,7 +43,7 @@
       "depart": "2026-12-25",
       "first_seen": "2026-12-06",
       "soldout_at": "2026-12-06",
-      "missing_since": null,
+      "missing_since": "2026-12-10",
       "marks": {
         "official": "few",
         "his": "ng",
@@ -61,7 +61,7 @@
       "depart": "2026-12-26",
       "first_seen": "2026-12-06",
       "soldout_at": null,
-      "missing_since": null,
+      "missing_since": "2026-12-10",
       "marks": {
         "official": "ok",
         "his": "ans",
@@ -83,15 +83,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "神戸",
       "course": "神戸発 新春の神戸・東京クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_UKB_113095.html"
-      }
+      "urls": {}
     },
     "2027-01-06": {
       "depart": "2027-01-06",
@@ -101,15 +99,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "東京",
       "course": "東京発着 旅はじめ 四日市クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_TYO_113049.html"
-      }
+      "urls": {}
     },
     "2027-01-11": {
       "depart": "2027-01-11",
@@ -119,15 +115,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "横浜",
       "course": "新春の清水クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_YOK_113050.html"
-      }
+      "urls": {}
     },
     "2027-02-27": {
       "depart": "2027-02-27",
@@ -137,15 +131,13 @@
       "marks": {
         "official": "ok",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "早春の週末 駿河湾クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_113051.html"
-      }
+      "urls": {}
     },
     "2027-03-02": {
       "depart": "2027-03-02",
@@ -155,15 +147,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 2,
       "port": "横浜",
       "course": "春の横浜・名古屋ワンナイトクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_2D_YOK_113052.html"
-      }
+      "urls": {}
     },
     "2027-03-05": {
       "depart": "2027-03-05",
@@ -173,15 +163,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "博多",
       "course": "博多 A-style クルーズ ～春彩～",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_HKP_113055.html"
-      }
+      "urls": {}
     },
     "2027-03-07": {
       "depart": "2027-03-07",
@@ -191,15 +179,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "博多",
       "course": "博多発 春の博多・那覇クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_HKP_113060.html"
-      }
+      "urls": {}
     },
     "2027-03-09": {
       "depart": "2027-03-09",
@@ -209,15 +195,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "那覇",
       "course": "A-plus 沖縄 〜宮古・石垣〜",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_OKA_113062.html"
-      }
+      "urls": {}
     },
     "2027-03-12": {
       "depart": "2027-03-12",
@@ -227,15 +211,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 5,
       "port": "那覇",
       "course": "A-plus 沖縄 〜石垣・基隆〜",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_5D_OKA_113063.html"
-      }
+      "urls": {}
     },
     "2027-03-20": {
       "depart": "2027-03-20",
@@ -245,15 +227,13 @@
       "marks": {
         "official": "few",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "洋上の連休 スプリングクルーズ",
-      "urls": {
-        "best1": "/B/ASUKATH/NI__ASUKATH_ASUKA_3D_YOK_113099.html"
-      }
+      "urls": {}
     },
     "2027-03-22": {
       "depart": "2027-03-22",
@@ -263,33 +243,29 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "春の横浜・神戸クルーズ",
-      "urls": {
-        "best1": "/B/ASUKATH/NI__ASUKATH_ASUKA_3D_YOK_113100.html"
-      }
+      "urls": {}
     },
     "2027-03-24": {
       "depart": "2027-03-24",
       "first_seen": "2026-12-06",
-      "soldout_at": null,
+      "soldout_at": "2026-12-10",
       "missing_since": null,
       "marks": {
-        "official": "few",
-        "his": "ans",
-        "best1": "ans",
+        "official": "ng",
+        "his": "ng",
+        "best1": null,
         "jtb": null
       },
       "days": 6,
       "port": "神戸",
       "course": "神戸発着 陽春の上五島・佐世保クルーズ",
-      "urls": {
-        "best1": "/B/ASUKATH/NI__ASUKATH_ASUKA_6D_UKB_113101.html"
-      }
+      "urls": {}
     },
     "2027-03-30": {
       "depart": "2027-03-30",
@@ -299,15 +275,13 @@
       "marks": {
         "official": "few",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 6,
       "port": "名古屋",
       "course": "名古屋発着 種子島・古仁屋 春の島めぐり",
-      "urls": {
-        "best1": "/B/ASUKATH/NI__ASUKATH_ASUKA_6D_NGP_113102.html"
-      }
+      "urls": {}
     },
     "2027-04-04": {
       "depart": "2027-04-04",
@@ -317,15 +291,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "名古屋",
       "course": "名古屋発 春の名古屋・博多クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_NGP_113133.html"
-      }
+      "urls": {}
     },
     "2027-04-06": {
       "depart": "2027-04-06",
@@ -335,15 +307,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 6,
       "port": "博多",
       "course": "博多発着 春うらら 宮古・那覇クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_6D_HKP_113145.html"
-      }
+      "urls": {}
     },
     "2027-04-16": {
       "depart": "2027-04-16",
@@ -353,15 +323,13 @@
       "marks": {
         "official": "few",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "春の週末 伊豆諸島周遊クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_113150.html"
-      }
+      "urls": {}
     },
     "2027-04-18": {
       "depart": "2027-04-18",
@@ -371,15 +339,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 6,
       "port": "横浜",
       "course": "麗春の別府・種子島クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_6D_YOK_121146.html"
-      }
+      "urls": {}
     },
     "2027-04-23": {
       "depart": "2027-04-23",
@@ -389,15 +355,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "春薫る 鳥羽 ウィークエンドクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121147.html"
-      }
+      "urls": {}
     },
     "2027-04-26": {
       "depart": "2027-04-26",
@@ -407,15 +371,13 @@
       "marks": {
         "official": "ok",
         "his": null,
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 46,
       "port": "横浜",
       "course": "〜飛鳥クルーズ就航35周年記念〜2027年アラスカ・西海岸・ハワイグランドクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_21O_YOK_117018.html"
-      }
+      "urls": {}
     },
     "2027-06-12": {
       "depart": "2027-06-12",
@@ -425,15 +387,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 8,
       "port": "神戸",
       "course": "神戸発着 西国めぐり しまなみ探訪クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_8D_UKB_121148.html"
-      }
+      "urls": {}
     },
     "2027-06-19": {
       "depart": "2027-06-19",
@@ -443,15 +403,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "神戸",
       "course": "神戸 A-style クルーズ 〜翠彩〜",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_UKB_121149.html"
-      }
+      "urls": {}
     },
     "2027-06-21": {
       "depart": "2027-06-21",
@@ -461,15 +419,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "神戸",
       "course": "神戸発 初夏の神戸・横浜クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_UKB_121150.html"
-      }
+      "urls": {}
     },
     "2027-06-23": {
       "depart": "2027-06-23",
@@ -479,15 +435,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "横浜",
       "course": "横浜発 初夏の函館・小樽クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_YOK_121151.html"
-      }
+      "urls": {}
     },
     "2027-06-26": {
       "depart": "2027-06-26",
@@ -497,15 +451,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "小樽",
       "course": "A-plus 北海道 〜稚内・網走〜",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_OTA_121152.html"
-      }
+      "urls": {}
     },
     "2027-06-30": {
       "depart": "2027-06-30",
@@ -515,15 +467,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "小樽",
       "course": "小樽発 初夏の小樽・金沢クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_OTA_121153.html"
-      }
+      "urls": {}
     },
     "2027-07-02": {
       "depart": "2027-07-02",
@@ -533,15 +483,13 @@
       "marks": {
         "official": "ok",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 8,
       "port": "金沢",
       "course": "金沢発着 夏の北海道クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_8D_KAP_121154.html"
-      }
+      "urls": {}
     },
     "2027-07-09": {
       "depart": "2027-07-09",
@@ -551,15 +499,13 @@
       "marks": {
         "official": "ok",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "金沢",
       "course": "金沢 A-style クルーズ 〜夏彩〜",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_KAP_121155.html"
-      }
+      "urls": {}
     },
     "2027-07-11": {
       "depart": "2027-07-11",
@@ -569,15 +515,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "金沢",
       "course": "金沢発 夏の金沢・博多クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_KAP_121156.html"
-      }
+      "urls": {}
     },
     "2027-07-14": {
       "depart": "2027-07-14",
@@ -587,15 +531,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "博多",
       "course": "博多発 夏の博多・神戸クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_HKP_121157.html"
-      }
+      "urls": {}
     },
     "2027-07-16": {
       "depart": "2027-07-16",
@@ -605,15 +547,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "神戸",
       "course": "神戸発着 日南花火クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_UKB_121158.html"
-      }
+      "urls": {}
     },
     "2027-07-21": {
       "depart": "2027-07-21",
@@ -623,15 +563,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "神戸",
       "course": "神戸発 夏の神戸・横浜クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_UKB_121159.html"
-      }
+      "urls": {}
     },
     "2027-07-23": {
       "depart": "2027-07-23",
@@ -641,15 +579,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "横浜",
       "course": "蒲郡花火クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_YOK_121160.html"
-      }
+      "urls": {}
     },
     "2027-07-27": {
       "depart": "2027-07-27",
@@ -659,15 +595,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 4,
       "port": "横浜",
       "course": "～麦わらの一味と航く～ ワンピース 鳥羽・伊豆諸島周遊クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_4D_YOK_121002.html"
-      }
+      "urls": {}
     },
     "2027-07-30": {
       "depart": "2027-07-30",
@@ -677,15 +611,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "～麦わらの一味と航く～ ワンピース ウィークエンド松崎クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121007.html"
-      }
+      "urls": {}
     },
     "2027-08-01": {
       "depart": "2027-08-01",
@@ -695,15 +627,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "～麦わらの一味と航く～ ワンピース みなとみらい花火クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121008.html"
-      }
+      "urls": {}
     },
     "2027-08-03": {
       "depart": "2027-08-03",
@@ -713,15 +643,13 @@
       "marks": {
         "official": "ok",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 7,
       "port": "横浜",
       "course": "竿燈・ねぶた祭クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_7D_YOK_121161.html"
-      }
+      "urls": {}
     },
     "2027-08-09": {
       "depart": "2027-08-09",
@@ -731,15 +659,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 6,
       "port": "横浜",
       "course": "伊東花火・阿波おどりクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_6D_YOK_121162.html"
-      }
+      "urls": {}
     },
     "2027-08-14": {
       "depart": "2027-08-14",
@@ -749,15 +675,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "夏休み ウィークエンドクルーズA",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121163.html"
-      }
+      "urls": {}
     },
     "2027-08-16": {
       "depart": "2027-08-16",
@@ -767,15 +691,13 @@
       "marks": {
         "official": "ok",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 5,
       "port": "横浜",
       "course": "熊野大花火・日高クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_5D_YOK_121164.html"
-      }
+      "urls": {}
     },
     "2027-08-20": {
       "depart": "2027-08-20",
@@ -785,15 +707,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "夏休み ウィークエンドクルーズB",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121165.html"
-      }
+      "urls": {}
     },
     "2027-08-25": {
       "depart": "2027-08-25",
@@ -803,15 +723,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "函館",
       "course": "函館発 夏の函館・佐渡・金沢クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D__121166.html"
-      }
+      "urls": {}
     },
     "2027-08-31": {
       "depart": "2027-08-31",
@@ -821,15 +739,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 5,
       "port": "金沢",
       "course": "金沢発着 済州・釜山クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_5D_KAP_121167.html"
-      }
+      "urls": {}
     },
     "2027-09-16": {
       "depart": "2027-09-16",
@@ -839,15 +755,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "HULA ON ASUKAⅡ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121168.html"
-      }
+      "urls": {}
     },
     "2027-09-18": {
       "depart": "2027-09-18",
@@ -856,16 +770,14 @@
       "missing_since": null,
       "marks": {
         "official": "ok",
-        "his": "ok",
-        "best1": "ans",
+        "his": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "連休利用 オータムクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121169.html"
-      }
+      "urls": {}
     },
     "2027-09-20": {
       "depart": "2027-09-20",
@@ -875,15 +787,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "横浜発 秋の横浜・名古屋クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121170.html"
-      }
+      "urls": {}
     },
     "2027-10-01": {
       "depart": "2027-10-01",
@@ -893,15 +803,13 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "ウィーンスタイルクルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121171.html"
-      }
+      "urls": {}
     },
     "2027-10-11": {
       "depart": "2027-10-11",
@@ -911,15 +819,13 @@
       "marks": {
         "official": "ng",
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 12,
       "port": "横浜",
       "course": "〜飛鳥クルーズ就航35周年記念〜 秋の日本一周クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_12D_YOK_121172.html"
-      }
+      "urls": {}
     },
     "2027-10-23": {
       "depart": "2027-10-23",
@@ -929,16 +835,16 @@
       "marks": {
         "official": "ok",
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "days": 3,
       "port": "横浜",
       "course": "横浜発 秋の横浜・博多クルーズ",
-      "urls": {
-        "best1": "/B/ASU/NI__ASU_ASUKA_3D_YOK_121173.html"
-      }
+      "urls": {}
     }
   },
-  "lastFailed": []
+  "lastFailed": [
+    "best1"
+  ]
 }

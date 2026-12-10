@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-10",
   "ship": "asuka3",
   "published": true,
-  "failed": [],
-  "errors": [],
-  "notes": [
-    "official:99963: 発売前（価格表なし）2026-12-13",
-    "official:99964: 発売前（価格表なし）2026-12-15"
-  ]
+  "failed": [
+    "best1"
+  ],
+  "errors": [
+    "best1: best1: 公式の日程と重なる日付が0件"
+  ],
+  "notes": []
 }

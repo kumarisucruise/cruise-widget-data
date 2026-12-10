@@ -1,8 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-10",
   "ship": "asuka2",
   "published": true,
-  "failed": [],
-  "errors": [],
+  "failed": [
+    "best1"
+  ],
+  "errors": [
+    "best1: best1: 公式の日程と重なる日付が0件"
+  ],
   "notes": []
 }

@@ -1,7 +1,7 @@
 {
   "ship": "asuka2",
   "label": "飛鳥II",
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "staleDays": 10,
   "agents": [
     {
@@ -25,23 +25,6 @@
   ],
   "cruises": [
     {
-      "depart": "2026-12-26",
-      "days": 9,
-      "port": "神戸",
-      "course": "神戸発着 ニューイヤー台湾クルーズ",
-      "new": false,
-      "st": {
-        "his": "ans",
-        "best1": "ans",
-        "jtb": null
-      },
-      "link": {
-        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_9D_UKB_113093.html",
-        "jtb": null
-      }
-    },
-    {
       "depart": "2027-01-04",
       "days": 3,
       "port": "神戸",
@@ -49,12 +32,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_113095.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -66,12 +49,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_TYO_113049.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -83,12 +66,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_113050.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -100,12 +83,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_113051.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -117,12 +100,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_2D_YOK_113052.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -134,12 +117,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_113055.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -151,12 +134,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_113060.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -168,12 +151,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_OKA_113062.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -185,12 +168,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_OKA_113063.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -202,12 +185,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_3D_YOK_113099.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -219,29 +202,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_3D_YOK_113100.html",
-        "jtb": null
-      }
-    },
-    {
-      "depart": "2027-03-24",
-      "days": 6,
-      "port": "神戸",
-      "course": "神戸発着 陽春の上五島・佐世保クルーズ",
-      "new": false,
-      "st": {
-        "his": "ans",
-        "best1": "ans",
-        "jtb": null
-      },
-      "link": {
-        "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_6D_UKB_113101.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -253,12 +219,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASUKATH%2FNI__ASUKATH_ASUKA_6D_NGP_113102.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -270,12 +236,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_NGP_113133.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -287,12 +253,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_HKP_113145.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -304,12 +270,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_113150.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -321,12 +287,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_YOK_121146.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -338,29 +304,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121147.html",
-        "jtb": null
-      }
-    },
-    {
-      "depart": "2027-04-26",
-      "days": 46,
-      "port": "横浜",
-      "course": "〜飛鳥クルーズ就航35周年記念〜2027年アラスカ・西海岸・ハワイグランドクルーズ",
-      "new": false,
-      "st": {
-        "his": null,
-        "best1": "ans",
-        "jtb": null
-      },
-      "link": {
-        "his": null,
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_21O_YOK_117018.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -372,12 +321,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_8D_UKB_121148.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -389,12 +338,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121149.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -406,12 +355,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121150.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -423,12 +372,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121151.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -440,12 +389,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_OTA_121152.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -457,12 +406,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_OTA_121153.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -474,12 +423,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_8D_KAP_121154.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -491,12 +440,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_KAP_121155.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -508,12 +457,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_KAP_121156.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -525,12 +474,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_HKP_121157.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -542,12 +491,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_UKB_121158.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -559,12 +508,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_UKB_121159.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -576,12 +525,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121160.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -593,12 +542,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_4D_YOK_121002.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -610,12 +559,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121007.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -627,12 +576,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121008.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -644,12 +593,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_7D_YOK_121161.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -661,12 +610,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_6D_YOK_121162.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -678,12 +627,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121163.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -695,12 +644,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_YOK_121164.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -712,12 +661,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121165.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -729,12 +678,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D__121166.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -746,12 +695,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_5D_KAP_121167.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -763,12 +712,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121168.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -779,13 +728,13 @@
       "course": "連休利用 オータムクルーズ",
       "new": false,
       "st": {
-        "his": "ok",
-        "best1": "ans",
+        "his": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121169.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -797,12 +746,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121170.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -814,12 +763,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121171.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -831,12 +780,12 @@
       "new": false,
       "st": {
         "his": "ans",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_12D_YOK_121172.html",
+        "best1": null,
         "jtb": null
       }
     },
@@ -848,12 +797,12 @@
       "new": false,
       "st": {
         "his": "ok",
-        "best1": "ans",
+        "best1": null,
         "jtb": null
       },
       "link": {
         "his": "https://t.afi-b.com/visit.php?a=Q10113i-e4809260_h&p=m9111287",
-        "best1": "https://px.a8.net/svt/ejp?a8mat=3T4D8E+9FYJ76+2VWA+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.best1cruise.com%2FB%2FASU%2FNI__ASU_ASUKA_3D_YOK_121173.html",
+        "best1": null,
         "jtb": null
       }
     }
