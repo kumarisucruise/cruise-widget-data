@@ -1,8 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-17",
   "ship": "asuka3",
-  "published": true,
+  "published": false,
   "failed": [],
-  "errors": [],
+  "errors": [
+    "消失: 2027-04-13, 2027-04-22, 2027-06-27（意図的なら ALLOW_REMOVE）"
+  ],
   "notes": []
 }
